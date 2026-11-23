@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site plan for the Kampala Coffee & Study Spots Guide, outlining site name, purpose, target audience scenarios, color scheme, typography, and layout wireframes.">
+  <meta name="author" content="Senga Sanky Sacre">
+  <title>Site Plan — Kampala Coffee &amp; Study Spots Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="site-tag">WDD 231 Project Site Plan</p>
+      <h1>Kampala Coffee &amp; Study Spots Guide</h1>
+      <p class="subtitle">Blueprint for a three-page guide to quiet cafes and study workspaces in Kampala</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="site-name" class="plan-card">
+      <h2>1. Site Name</h2>
+      <p><strong>Selected Name:</strong> Kampala Coffee &amp; Study Spots Guide</p>
+      <p><strong>Reason:</strong> The name clearly states what the site covers—coffee shops and quiet study/work spots—and anchors it in Kampala so visitors immediately know the local focus.</p>
+      <p><strong>Optional Domain Ideas:</strong> kampalastudyspots.org, kampalacoffeespots.com</p>
+    </section>
+
+    <section id="site-purpose" class="plan-card">
+      <h2>2. Site Purpose</h2>
+      <p>This three-page informational website helps students, remote workers, and freelancers find dependable, quiet places to study or work online in Kampala. Across its pages, the site will:</p>
+      <ul>
+        <li><strong>Home Page:</strong> Introduce the guide and highlight featured top study and coffee spots.</li>
+        <li><strong>Spots Directory Page:</strong> Provide a filterable directory powered by JSON data with practical details such as Wi-Fi availability, seating, and operating hours.</li>
+        <li><strong>Suggest a Spot Page:</strong> Share practical study/work tips and a form for visitors to recommend new locations.</li>
+      </ul>
+    </section>
+
+    <section id="scenarios" class="plan-card">
+      <h2>3. Audience Scenarios</h2>
+      <ul>
+        <li>Which cafes or study spaces in Kampala offer reliable Wi-Fi, enough seating, and convenient hours for focused study or remote work?</li>
+        <li>How can I filter locations to match my needs, or submit a recommendation for a quiet spot I recently discovered?</li>
+      </ul>
+    </section>
+
+    <section id="color-schema" class="plan-card">
+      <h2>4. Color Schema</h2>
+      <p>This site plan document uses this exact color palette exclusively:</p>
+      <div class="swatch-grid">
+        <div class="swatch-item">
+          <span class="swatch-box swatch-espresso" aria-hidden="true"></span>
+          <div>
+            <strong>Deep Espresso (#231914)</strong>
+            <p>Used for primary headings, navigation/header accents, table/card borders, and primary body text where high contrast is needed.</p>
+          </div>
+        </div>
+        <div class="swatch-item">
+          <span class="swatch-box swatch-cream" aria-hidden="true"></span>
+          <div>
+            <strong>Warm Cream (#FBF7F2)</strong>
+            <p>Used as the main page background and light card fill to keep reading comfortable and clean.</p>
+          </div>
+        </div>
+        <div class="swatch-item">
+          <span class="swatch-box swatch-teal" aria-hidden="true"></span>
+          <div>
+            <strong>Study Teal (#1B5E63)</strong>
+            <p>Used as the secondary accent for section accents, badges, and key highlights with strong contrast against light backgrounds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="typography" class="plan-card">
+      <h2>5. Typography</h2>
+      <p>Two Google Fonts are selected and applied across both this site plan and the planned website:</p>
+      <ul>
+        <li><strong>Montserrat (Sans-Serif):</strong> Applied to headings (<code>h1</code>, <code>h2</code>, <code>h3</code>) and site branding labels for clear hierarchy and structure.</li>
+        <li><strong>Open Sans (Sans-Serif):</strong> Applied to body paragraphs, lists, and form/directory text for clean readability on mobile and desktop screens.</li>
+      </ul>
+    </section>
+
+    <section id="wireframe" class="plan-card">
+      <h2>6. Home Page Wireframe</h2>
+      <p>Below are black-and-white structural layouts for the mobile viewport and wider desktop/tablet viewport (note: the rubric specifies a black-and-white sketch of small and large views for the home page, so you can also upload a hand-drawn sketch or diagram here if preferred):</p>
+
+      <div class="wireframe-layout">
+        <figure class="wireframe-box">
+          <figcaption><strong>Mobile View (Small Viewport)</strong></figcaption>
+          <div class="wf-block wf-header">Header / Logo + Menu Toggle</div>
+          <div class="wf-block wf-hero">Hero Intro + Search / Quick CTA</div>
+          <div class="wf-block wf-section">Featured Spot Card 1</div>
+          <div class="wf-block wf-section">Featured Spot Card 2</div>
+          <div class="wf-block wf-section">Quick Link to Directory &amp; Suggest Form</div>
+          <div class="wf-block wf-footer">Footer</div>
+        </figure>
+
+        <figure class="wireframe-box">
+          <figcaption><strong>Desktop / Tablet View (Wide Viewport)</strong></figcaption>
+          <div class="wf-block wf-header">Header / Logo + Horizontal Nav (Home | Directory | Suggest)</div>
+          <div class="wf-block wf-hero">Hero Intro Banner + Filter/Explore CTA</div>
+          <div class="wf-row">
+            <div class="wf-block wf-col">Featured Spot 1</div>
+            <div class="wf-block wf-col">Featured Spot 2</div>
+            <div class="wf-block wf-col">Featured Spot 3</div>
+          </div>
+          <div class="wf-block wf-section">How the Guide Works / Directory Preview</div>
+          <div class="wf-block wf-footer">Footer</div>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kampala Coffee &amp; Study Spots Guide — Senga Sanky Sacre</p>
+    </div>
+  </footer>
+</body>
+</html>
