@@ -1,61 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chamber Directory - Chamber of Commerce</title>
-    <meta name="description" content="Directory page showcasing local chamber member businesses, services, and membership tiers.">
-    <meta name="author" content="Senga Sanky Sacre">
-    
-    <!-- Open Graph Social Meta Tags -->
-    <meta property="og:title" content="Chamber Directory - Connect with Local Businesses.">
-    <meta property="og:description" content="Explore local chamber member businesses and connect with our community network.">
-    <meta property="og:image" content="https://sankysacre.github.io/wdd231/chamber/images/techhub.jpg">
-    <meta property="og:url" content="https://sankysacre.github.io/wdd231/chamber/directory.html">
-
-    <!-- Favicon -->
-    <link rel="icon" href="images/favicon.ico">
-
-    <!-- Google Fonts Preconnects and Stylesheet -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-
-    <!-- External CSS Stylesheets -->
-    <link rel="stylesheet" href="styles/normalize.css">
-    <link rel="stylesheet" href="styles/small.css">
-    <link rel="stylesheet" href="styles/larger.css">
-
-    <!-- External JavaScript with defer -->
-    <script src="scripts/directory.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover local districts, business hubs, demographics, and points of interest in the Chamber of Commerce area.">
+  <meta name="author" content="Senga Sanky Sacre">
+  <title>Discover | Chamber of Commerce</title>
+  <link rel="icon" href="images/favicon.ico">
+  <meta property="og:title" content="Discover Kampala | Chamber of Commerce">
+  <meta property="og:description" content="Explore eight key commercial districts, logistics corridors, and business hubs across the Kampala Chamber of Commerce region.">
+  <meta property="og:image" content="https://sankysacre.github.io/wdd231/chamber/images/discover-1.webp">
+  <meta property="og:url" content="https://sankysacre.github.io/wdd231/chamber/discover.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/discover.css">
+  <script type="module" src="scripts/discover.js"></script>
 </head>
 <body>
-    <header>
-        <span>Chamber of Commerce</span>
-        <nav>
-            <ul class="navigation">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="directory.html">Directory</a></li>
-                <li><a href="join.html">Join</a></li>
-                <li><a href="discover.html">Discover</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Chamber of Commerce</a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Directory</a></li>
+          <li><a href="join.html">Join</a></li>
+          <li><a href="discover.html" class="active" aria-current="page">Discover</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <h1>Member Directory</h1>
-        
-        <div class="menu">
-            <button id="grid">Grid</button>
-            <button id="list">List</button>
-        </div>
+  <main class="discover-main">
+    <section class="discover-intro" aria-labelledby="discover-heading">
+      <h1 id="discover-heading">Discover Our Region</h1>
+      <p>Explore eight key business districts, logistics corridors, and community hubs supporting growth and investment.</p>
+      <p id="visit-message" class="visit-banner" role="status" aria-live="polite"></p>
+    </section>
 
-        <!-- Container where JavaScript renders member cards -->
-        <div id="cards" class="grid"></div>
-    </main>
+    <section aria-label="Points of interest">
+      <div id="discover-cards" class="discover-grid"></div>
+    </section>
+  </main>
 
-    <footer>
-        <p>&copy; <span id="year"></span> | Senga Sanky Sacre | WDD 231</p>
-    </footer>
+  <footer class="site-footer">
+    <p>&copy; <span id="current-year">2026</span> Chamber of Commerce | WDD 231</p>
+  </footer>
 </body>
 </html>
