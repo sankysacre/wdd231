@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kampala Coffee &amp; Study Spots Guide | Home</title>
+  <meta name="description" content="Discover study-friendly cafes and quiet workspaces across Kampala with reliable Wi-Fi, seating details, and hours.">
+  <meta name="author" content="Senga Sanky Sacre">
+  <meta property="og:title" content="Kampala Coffee &amp; Study Spots Guide">
+  <meta property="og:description" content="Practical study cafes and quiet workspaces across Kampala for students and remote work.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <img src="images/favicon.svg" alt="" width="28" height="28">
+        <span>Kampala Study Spots</span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+    </div>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="directory.html">Spots Directory</a>
+      <a href="suggest.html">Suggest a Spot</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <section class="hero">
+      <div>
+        <h1>Quiet Cafes &amp; Study Spots in Kampala</h1>
+        <p>Find dependable coffee shops and workspaces around Kololo, Nakasero, Bugolobi, Bukoto, and Ntinda for focused coursework, coding, and remote tasks.</p>
+        <a class="btn" href="directory.html">Explore All Spots</a>
+      </div>
+      <div class="hero-media">
+        <img src="images/hero.webp" alt="Laptop, notebook, and coffee cup on a cafe table for studying" width="1200" height="675">
+      </div>
+    </section>
+
+    <section class="section-block" aria-labelledby="featured-heading">
+      <div class="section-heading">
+        <h2 id="featured-heading">Featured Study Recommendations</h2>
+        <a href="directory.html">View full directory</a>
+      </div>
+      <div id="featured-spots" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="spot-modal" class="spot-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <h2 id="modal-title">Spot Details</h2>
+      <button id="close-modal" class="modal-close" type="button" aria-label="Close modal">Close</button>
+    </div>
+    <div id="modal-content"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-meta">&copy; <span id="copyright-year">2026</span> Senga Sanky Sacre &bull; Kampala Coffee &amp; Study Spots Guide &bull; Last Modified: <span id="last-modified"></span></p>
+      <div class="footer-links">
+        <a href="attributions.html">Attributions</a>
+        <a href="https://youtu.be/example" target="_blank" rel="noopener noreferrer">Project Video</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

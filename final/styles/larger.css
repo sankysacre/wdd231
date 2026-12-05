@@ -1,0 +1,44 @@
+@media (min-width: 640px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  .primary-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0;
+    background-color: transparent;
+  }
+
+  .hero {
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    padding: 1.75rem;
+  }
+
+  .filter-bar {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: end;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tips-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+}
+
+@media (min-width: 960px) {
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

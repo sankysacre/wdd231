@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spots Directory | Kampala Coffee &amp; Study Spots Guide</title>
+  <meta name="description" content="Filter Kampala cafes and workspaces by neighborhood, Wi-Fi reliability, and noise level.">
+  <meta name="author" content="Senga Sanky Sacre">
+  <meta property="og:title" content="Kampala Study Spots Directory">
+  <meta property="og:description" content="Filter study-friendly cafes across Kampala by neighborhood, Wi-Fi, and atmosphere.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script type="module" src="scripts/directory.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <img src="images/favicon.svg" alt="" width="28" height="28">
+        <span>Kampala Study Spots</span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+    </div>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="directory.html" aria-current="page">Spots Directory</a>
+      <a href="suggest.html">Suggest a Spot</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <div class="page-header">
+      <h1>Kampala Study Spots Directory</h1>
+      <p>Browse and filter study cafes and workspaces. Your active filter and saved spots are saved locally in your browser.</p>
+    </div>
+
+    <section aria-label="Filter study spots">
+      <form id="filter-form" class="filter-bar">
+        <div class="field-group">
+          <label for="neighborhood-filter">Neighborhood</label>
+          <select id="neighborhood-filter" name="neighborhood">
+            <option value="all">All Neighborhoods</option>
+            <option value="Kololo">Kololo</option>
+            <option value="Nakasero">Nakasero</option>
+            <option value="Bugolobi">Bugolobi</option>
+            <option value="Bukoto">Bukoto</option>
+            <option value="Ntinda">Ntinda</option>
+            <option value="Mengo">Mengo</option>
+            <option value="Kabalagala">Kabalagala</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="noise-filter">Noise Level</label>
+          <select id="noise-filter" name="noise">
+            <option value="all">All Noise Levels</option>
+            <option value="Quiet">Quiet</option>
+            <option value="Moderate">Moderate</option>
+            <option value="Lively">Lively</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="search-input">Search Name or Seating</label>
+          <input id="search-input" name="search" type="search" placeholder="e.g., Kololo, desk, fiber">
+        </div>
+      </form>
+    </section>
+
+    <section class="section-block" aria-labelledby="results-heading">
+      <div class="section-heading">
+        <h2 id="results-heading">Matching Spots (<span id="results-count">0</span>)</h2>
+        <button id="reset-filters" class="btn btn-secondary" type="button">Reset Filters</button>
+      </div>
+      <div id="spots-grid" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="spot-modal" class="spot-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <h2 id="modal-title">Spot Details</h2>
+      <button id="close-modal" class="modal-close" type="button" aria-label="Close modal">Close</button>
+    </div>
+    <div id="modal-content"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-meta">&copy; <span id="copyright-year">2026</span> Senga Sanky Sacre &bull; Kampala Coffee &amp; Study Spots Guide &bull; Last Modified: <span id="last-modified"></span></p>
+      <div class="footer-links">
+        <a href="attributions.html">Attributions</a>
+        <a href="https://youtu.be/example" target="_blank" rel="noopener noreferrer">Project Video</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

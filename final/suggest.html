@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suggest a Spot | Kampala Coffee &amp; Study Spots Guide</title>
+  <meta name="description" content="Practical tips for studying at Kampala cafes plus a form to recommend a new study spot.">
+  <meta name="author" content="Senga Sanky Sacre">
+  <meta property="og:title" content="Suggest a Study Spot in Kampala">
+  <meta property="og:description" content="Share a reliable cafe or quiet workspace in Kampala and read practical study tips.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script type="module" src="scripts/navigation.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <img src="images/favicon.svg" alt="" width="28" height="28">
+        <span>Kampala Study Spots</span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+    </div>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="directory.html">Spots Directory</a>
+      <a href="suggest.html" aria-current="page">Suggest a Spot</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <div class="page-header">
+      <h1>Study Tips &amp; Suggest a Spot</h1>
+      <p>Practical habits for productive sessions around Kampala, followed by a form to recommend a spot.</p>
+    </div>
+
+    <ul class="tips-list">
+      <li class="tip-card">
+        <h2>Arrive Before Peak Hours</h2>
+        <p>Morning windows between 7:30 AM and 10:00 AM usually offer quieter tables and easier access to wall outlets.</p>
+      </li>
+      <li class="tip-card">
+        <h2>Carry a Charged Power Bank</h2>
+        <p>Even at venues with outlets, a charged power bank keeps laptops and phones running during busy hours or seating moves.</p>
+      </li>
+      <li class="tip-card">
+        <h2>Keep Backup Connectivity Ready</h2>
+        <p>Cafe Wi-Fi can slow down or fluctuate, so having mobile data ready prevents interruptions during timed tasks or uploads.</p>
+      </li>
+      <li class="tip-card">
+        <h2>Order Steadily &amp; Keep Space Tidy</h2>
+        <p>Support the venue with regular coffee or snack orders and keep bags tucked under tables so walkways stay clear.</p>
+      </li>
+    </ul>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Recommend a Study Spot</h2>
+      <form class="submission-form" action="thankyou.html" method="get">
+        <div class="field-group">
+          <label for="spot-name">Cafe or Workspace Name</label>
+          <input id="spot-name" name="spotName" type="text" required>
+        </div>
+
+        <div class="field-group">
+          <label for="neighborhood">Neighborhood</label>
+          <select id="neighborhood" name="neighborhood" required>
+            <option value="">Choose a neighborhood</option>
+            <option value="Kololo">Kololo</option>
+            <option value="Nakasero">Nakasero</option>
+            <option value="Bugolobi">Bugolobi</option>
+            <option value="Bukoto">Bukoto</option>
+            <option value="Ntinda">Ntinda</option>
+            <option value="Mengo">Mengo</option>
+            <option value="Kabalagala">Kabalagala</option>
+            <option value="Other Kampala Area">Other Kampala Area</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="wifi-quality">Wi-Fi &amp; Power Notes</label>
+          <input id="wifi-quality" name="wifiNotes" type="text" placeholder="e.g., Reliable fiber, sockets near back tables" required>
+        </div>
+
+        <div class="field-group">
+          <label for="best-time">Best Time to Study</label>
+          <input id="best-time" name="bestTime" type="text" placeholder="e.g., Weekday mornings before 11 AM" required>
+        </div>
+
+        <div class="field-group">
+          <label for="notes">Why Do You Recommend It?</label>
+          <textarea id="notes" name="notes" rows="4" required></textarea>
+        </div>
+
+        <div>
+          <button class="btn" type="submit">Submit Spot Suggestion</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-meta">&copy; <span id="copyright-year">2026</span> Senga Sanky Sacre &bull; Kampala Coffee &amp; Study Spots Guide &bull; Last Modified: <span id="last-modified"></span></p>
+      <div class="footer-links">
+        <a href="attributions.html">Attributions</a>
+        <a href="https://youtu.be/example" target="_blank" rel="noopener noreferrer">Project Video</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

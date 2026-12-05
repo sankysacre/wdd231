@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suggestion Received | Kampala Coffee &amp; Study Spots Guide</title>
+  <meta name="description" content="Confirmation page displaying your submitted Kampala study spot suggestion.">
+  <meta name="author" content="Senga Sanky Sacre">
+  <meta property="og:title" content="Suggestion Received | Kampala Coffee &amp; Study Spots Guide">
+  <meta property="og:description" content="Summary of the study spot details you submitted.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script type="module" src="scripts/thankyou.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <img src="images/favicon.svg" alt="" width="28" height="28">
+        <span>Kampala Study Spots</span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+    </div>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="directory.html">Spots Directory</a>
+      <a href="suggest.html" aria-current="page">Suggest a Spot</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <div class="page-header">
+      <h1>Spot Suggestion Summary</h1>
+      <p>Here are the details submitted through the recommendation form:</p>
+    </div>
+
+    <section id="submission-summary" class="summary-box" aria-live="polite"></section>
+
+    <p><a class="btn" href="directory.html">Back to Directory</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-meta">&copy; <span id="copyright-year">2026</span> Senga Sanky Sacre &bull; Kampala Coffee &amp; Study Spots Guide &bull; Last Modified: <span id="last-modified"></span></p>
+      <div class="footer-links">
+        <a href="attributions.html">Attributions</a>
+        <a href="https://youtu.be/example" target="_blank" rel="noopener noreferrer">Project Video</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
