@@ -23,11 +23,18 @@ html {
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
   color: var(--ink-primary);
   background-color: var(--bg-page);
   overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.brand-link {
+  font-family: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 img {

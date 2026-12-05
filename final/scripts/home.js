@@ -2,14 +2,26 @@ import { initNavigation } from "./navigation.js";
 
 initNavigation();
 
+const HOME_LAST_SPOT_KEY = "kampalaStudyLastFeaturedSpot";
+
 const featuredContainer = document.querySelector("#featured-spots");
 const modal = document.querySelector("#spot-modal");
 const modalTitle = document.querySelector("#modal-title");
 const modalContent = document.querySelector("#modal-content");
 const closeModalBtn = document.querySelector("#close-modal");
 
+function saveLastViewedSpot(spotId) {
+  try {
+    localStorage.setItem(HOME_LAST_SPOT_KEY, spotId);
+    return localStorage.getItem(HOME_LAST_SPOT_KEY);
+  } catch {
+    return null;
+  }
+}
+
 function openSpotModal(spot) {
   if (!modal || !modalTitle || !modalContent) return;
+  saveLastViewedSpot(spot.id);
   modalTitle.textContent = spot.name;
   modalContent.innerHTML = `
     <p><strong>Neighborhood:</strong> ${spot.neighborhood}</p>
